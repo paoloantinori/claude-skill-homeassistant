@@ -440,7 +440,7 @@ post_reload_check
 **❌ WRONG:**
 ```bash
 # Trying to reload a YAML-defined input_boolean
-hass-cli service call homeassistant.reload_config_entry --arguments entity_id=input_boolean.paolo_staleness_latch
+hass-cli service call homeassistant.reload_config_entry --arguments entity_id=input_boolean.tracker_debug_mode
 # ValueError: There were no matching config entries to reload
 ```
 
@@ -527,7 +527,7 @@ hass-cli state get device_tracker.phone_name
 ```
 
 **Use cases:**
-- Testing staleness detection logic
+- Testing presence detection logic
 - Forcing GPS update after airplane mode
 - Triggering sensor refresh that appears stuck
 - Debugging entity update behavior

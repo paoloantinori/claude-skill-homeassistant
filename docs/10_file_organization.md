@@ -153,7 +153,7 @@ input_boolean: !include_dir_merge_named input_boolean
 hassio/
 ├── configuration.yaml          # Defines: !include_dir_merge_named input_boolean
 ├── input_boolean/              # ← HA loads from HERE
-│   ├── paolo_staleness_latch.yaml
+│   ├── location.yaml
 │   ├── test_bayes.yaml
 │   └── other_helpers.yaml
 └── input_boolean.yaml          # ← NOT used by HA (would require restart)

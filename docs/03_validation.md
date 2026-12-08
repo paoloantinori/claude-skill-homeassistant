@@ -136,7 +136,7 @@ ssh ha "ha core logs | tail -50" | grep -E "(ERROR|error)"
 ssh ha "ha core logs | tail -100" | grep "23:2[2-9]" | grep -E "(ERROR|error)"
 
 # Filter by automation name
-ssh ha "ha core logs | tail -100" | grep "staleness_latch"
+ssh ha "ha core logs | tail -100" | grep "Lavatrice"
 ```
 
 ---
